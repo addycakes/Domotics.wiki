@@ -9,7 +9,7 @@ Communication
 * [REST](https://github.com/addycakes/Domotics/wiki/REST)
  
 Audio/Video
-* [Streams](https://github.com/addycakes/Domotics/wiki/Video-Streaming)
+* [Streams](https://github.com/addycakes/Domotics/wiki/Video-Stream)
 * [Recording](https://github.com/addycakes/Domotics/wiki/Video-Recording)
 * [Mumble Intercom](https://github.com/addycakes/Domotics/wiki/Intercom)
 * [Announcements](https://github.com/addycakes/Domotics/wiki/Announcements)
