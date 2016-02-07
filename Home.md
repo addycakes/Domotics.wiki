@@ -4,7 +4,7 @@ My personal home automation system.  Composed of Raspberry Pi and Arduino contro
 
 Communication
 * [SSH](https://github.com/addycakes/Domotics/wiki/SSH)
-* [Push Notifications]
+* Push Notifications
 * Text Message/Email
 * REST
  
