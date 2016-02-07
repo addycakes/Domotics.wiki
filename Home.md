@@ -3,7 +3,7 @@
 My personal home automation system.  Composed of Raspberry Pi and Arduino controlled sensors and cameras.
 
 Communication
-* SSH
+* [SSH](https://github.com/addycakes/Domotics/wiki/SSH)
 * Push Notifications
 * Text Message/Email
 * REST
