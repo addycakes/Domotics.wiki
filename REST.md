@@ -1,4 +1,4 @@
-All the Arduinos are running a variation of the default bridge script.  The code is [available here(https://github.com/addycakes/Domotics/blob/master/Bridge/Bridge.ino).
+All the Arduinos are running a variation of the default bridge script.  The code is [available here](https://github.com/addycakes/Domotics/blob/master/Bridge/Bridge.ino).
 
 The main raspberry pi runs two python scripts via cron schedule. The first ([code here](https://github.com/addycakes/Domotics/blob/master/Status.py)) checks the status of the house sensors.  The second ([code here](https://github.com/addycakes/Domotics/blob/master/Utility.py)) monitors the electricity and water consumption/generation.  They run every minute and 5 minutes respectively.
 
