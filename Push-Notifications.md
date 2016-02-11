@@ -8,7 +8,7 @@ One tip for once the app is all setup for remote notifications; place this line
 </pre>
 in the didFinishLaunchingWithOptions method of AppDelegate.m to call didRegisterForRemoteNotificationsWithDeviceToken and get your device token, which is needed by PyAPNS to send the notification to your phone.
 
-For PyAPNS, you need the cert and key .pem files to be separate, so you can skip those steps of Ray's guide.  Once you have the .pem files created and the app setup, all that is left is to put the .pem files on the raspberry pi and write a script to test it out.
+For PyAPNS, you need the separate cert and key .pem files, so skip those steps of Ray's guide.  Once you have the .pem files created and the app setup, all that is left is to put the .pem files on the raspberry pi and write a script to test it out.
 
 The trick I found to making it work without any user interaction is to not use a password during the creation of the .pem key file, or remove it after the fact if you already entered one.
 
