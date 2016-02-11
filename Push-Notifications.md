@@ -1,1 +1,1 @@
-Test
+To setup Apple Push Notifications Service (APNS) between the raspberry pi and an iOS device you need to first configure an Xcode project for push notifications and install a service on the pi to send notifications.  I followed [Ray Wenderlich's excellent guide](http://www.raywenderlich.com/32960/apple-push-notification-services-in-ios-6-tutorial-part-1) on configuring an app for APNS and used this [python library by djacobs](https://github.com/djacobs/PyAPNs) to send notifications.
