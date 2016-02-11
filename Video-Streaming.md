@@ -5,8 +5,7 @@ To start on boot for the pi, create a shell script with:
 <pre>
 #!/bin/bash
 cd /home/pi/mjpg-streamer/mjpg-streamer/
-./mjpg_streamer -i "./input_uvc.so -d /dev/video0 -f 10" 
--o "./output_http.so -p YOURPORT -w ./www" &
+./mjpg_streamer -i "./input_uvc.so -d /dev/video0 -f 10" -o "./output_http.so -p YOURPORT -w ./www" &
 </pre>
 
 Make sure to chmod 700 the script to make it executable.  Then add this line to /etc/rc.local to have the script run when the pi starts up:
