@@ -12,4 +12,4 @@ For PyAPNS, you need the cert and key .pem files to be separate, so you can skip
 
 The trick I found to making it work without any user interaction is to not use a password during the creation of the .pem key file, or remove it after the fact if you already entered one.
 
-[Here is a program](https://github.com/addycakes/Domotics/BreakIn.py) I used to send a notification when a door is opened when nobody is home.
+[Here is a program](https://github.com/addycakes/Domotics/BreakIn.py) I use to send a notification when a door is opened when nobody is home.
