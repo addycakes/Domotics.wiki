@@ -2,16 +2,11 @@ To setup Apple Push Notifications Service (APNS) between the raspberry pi and an
 
 I followed [Ray Wenderlich's excellent guide](http://www.raywenderlich.com/32960/apple-push-notification-services-in-ios-6-tutorial-part-1) on configuring an app for APNS and used this [python library by djacobs](https://github.com/djacobs/PyAPNs) to send notifications.
 
-One tip for once the app is all setup for remote notifications, place this line
+One tip for once the app is all setup for remote notifications; place this line
 <pre>
     [[UIApplication sharedApplication] registerForRemoteNotifications];
 </pre>
-in the didFinishLaunchingWithOptions method of AppDelegate.m will call didRegisterForRemoteNotificationsWithDeviceToken and allow you to get your device token
-
-<pre>
- UIUserNotificationSettings* notificationSettings = [UIUserNotificationSettings settingsForTypes:UIUserNotificationTypeAlert | UIUserNotificationTypeBadge | UIUserNotificationTypeSound categories:nil];
-    [[UIApplication sharedApplication] registerUserNotificationSettings:notificationSettings];
-</pre>
+in the didFinishLaunchingWithOptions method of AppDelegate.m to call didRegisterForRemoteNotificationsWithDeviceToken and get your device token, which is needed by PyAPNS to send the notification to your phone.
 
 For PyAPNS, you need the cert and key .pem files to be separate, so you can skip those steps of Ray's guide.  Once you have the .pem files created and the app setup, all that is left is to put the .pem files on the raspberry pi and write a script to test it out.
 
