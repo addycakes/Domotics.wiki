@@ -1,5 +1,7 @@
 Both the arduino yun and raspberry pi run mjpg-streamer on boot to stream video from a UVC usb webcam to specific port on the local network.  This port can be forwarded to allow for viewing outside the LAN.
 
+To install mjpg-streamer I followed [adafruit's setup guide for arduino](https://learn.adafruit.com/wireless-security-camera-arduino-yun/introduction), 
+
 To start on boot for the pi, create a shell script with:
 
 <pre>
