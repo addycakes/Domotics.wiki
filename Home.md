@@ -18,5 +18,5 @@ Sensors
 * [Power Out Sensor/UPS](https://github.com/addycakes/Domotics/wiki/Power-Out-UPS-Sensor)
 * [Water Monitor](https://github.com/addycakes/Domotics/wiki/Water-Monitor)
 * [Electric Monitor](https://github.com/addycakes/Domotics/wiki/Electric-Monitor)
-* [Noise Sensor](https://github.com/addycakes/Domotics/wiki/Noise-Sensor)
+* [Noise Sensor](https://github.com/addycakes/Domotics/blob/master/NoiseSensor.py)
 * [Thermostat](https://github.com/addycakes/Domotics/wiki/Thermostat)
